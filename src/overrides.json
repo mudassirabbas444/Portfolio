@@ -1,0 +1,163 @@
+{
+ "ai-business-os": {
+  "k": "AI",
+  "ic": "🧠",
+  "d": "Multi-tenant AI sales OS for Pakistani SMEs. An AI agent answers customers on WhatsApp and Instagram (text and voice, in English and Urdu), takes orders, matches photos to catalog products, books appointments and hands off to staff. Owners run it from a React Native app and Next.js portals, with a NestJS API, BullMQ queues and a Python AI service behind it. It reports what the AI earned each month.",
+  "name": "AI Business OS",
+  "tech": [
+   "React Native",
+   "NestJS",
+   "Next.js",
+   "Python AI service",
+   "BullMQ",
+   "WhatsApp",
+   "PostgreSQL"
+  ]
+ },
+ "vendai-pos": {
+  "k": "Web",
+  "ic": "🧾",
+  "d": "Offline-first restaurant POS for up to 20 devices on one local network. Cashier PCs, waiter tablets and kitchen screens are installable PWAs that take dine-in and takeaway orders, print kitchen tickets over ESC/POS and collect payment with no internet. Includes recipes, inventory, purchasing, reports and roles, in English and Urdu (RTL), light and dark.",
+  "name": "VendAI POS",
+  "tech": [
+   "React PWA",
+   "NestJS",
+   "PostgreSQL",
+   "Drizzle",
+   "Dexie",
+   "Socket.io",
+   "Urdu RTL"
+  ]
+ },
+ "job-agent": {
+  "k": "AI",
+  "ic": "🕵️",
+  "d": "Multi-tenant job-application automation: discovers postings, scores fit, tailors a résumé with a fact-check guard, renders a PDF and submits the application."
+ },
+ "tadex": {
+  "k": "Web",
+  "ic": "🪙",
+  "d": "Gold/USDT pool-based trading platform: Turborepo monorepo with a NestJS REST + WebSocket API, a Next.js frontend, shared types and a Supabase data layer.",
+  "name": "TadeX"
+ },
+ "earnx": {
+  "k": "Web",
+  "ic": "💸",
+  "d": "Earnings platform web app built with Next.js and Supabase, with Zustand state, row-level data access and a responsive Tailwind UI."
+ },
+ "hbderp": {
+  "k": "Web",
+  "ic": "🏢",
+  "d": "Modular ERP built on Next.js and TypeScript with Drizzle ORM, one module at a time, backed by architecture docs, API docs and decision records for every domain module."
+ },
+ "dealistan": {
+  "k": "Web",
+  "ic": "🏷️",
+  "d": "Deals marketplace: React + Tailwind frontend on an Express/MongoDB backend with real-time updates over Socket.io."
+ },
+ "ghazali foods": {
+  "k": "Web",
+  "ic": "🍽️",
+  "d": "Food ordering storefront: React + Tailwind frontend and an Express/MongoDB backend with real-time order updates."
+ },
+ "roi": {
+  "k": "Web",
+  "ic": "🌐",
+  "d": "Network marketing platform where members register with email verification or Google, buy investment plans, earn and climb ranks, and request withdrawals to saved payment accounts. A full admin panel manages users, plans, ranks, investments, withdrawals, payment accounts and support tickets. React + Tailwind frontend on an Express/MongoDB API with Firebase.",
+  "name": "ROI",
+  "tech": [
+   "React",
+   "Tailwind CSS",
+   "Express",
+   "MongoDB",
+   "Firebase",
+   "Admin panel"
+  ]
+ },
+ "freelancehive": {
+  "k": "AI",
+  "ic": "🐝"
+ },
+ "debatify": {
+  "k": "AI",
+  "ic": "🗣️"
+ },
+ "chat app": {
+  "k": "Mobile",
+  "ic": "💬"
+ },
+ "event booking api": {
+  "k": "Backend",
+  "ic": "🎟️"
+ },
+ "salemart": {
+  "k": "Mobile",
+  "ic": "🛍️"
+ },
+ "job board api": {
+  "k": "Backend",
+  "ic": "💼"
+ },
+ "airlinereservationsystem": {
+  "k": "Desktop",
+  "ic": "✈️",
+  "name": "Airline Reservation System",
+  "tech": [
+   "Java Swing",
+   "MySQL"
+  ]
+ },
+ "videomate": {
+  "k": "Web",
+  "ic": "🎬"
+ },
+ "hostel project": {
+  "k": "Web",
+  "ic": "🛏️",
+  "d": "Hostel management web application in PHP and MySQL for rooms, residents and fee records.",
+  "tech": [
+   "PHP",
+   "MySQL"
+  ]
+ },
+ "hostel database": {
+  "k": "Desktop",
+  "ic": "🗃️",
+  "d": "Java hostel management system backed by a relational MySQL schema for rooms, residents and payments.",
+  "tech": [
+   "Java",
+   "MySQL"
+  ]
+ },
+ "store management system": {
+  "k": "Desktop",
+  "ic": "🏪",
+  "d": "Java store management system covering inventory, sales and billing.",
+  "tech": [
+   "Java"
+  ]
+ },
+ "ecommerce website": {
+  "k": "Web",
+  "ic": "🛒",
+  "tech": [
+   "PHP",
+   "MySQL",
+   "Stripe"
+  ]
+ },
+ "android food app": {
+  "k": "Mobile",
+  "ic": "🍔",
+  "d": "Native Android food ordering app in Java: browse a menu, build a cart and place orders.",
+  "tech": [
+   "Java",
+   "Android"
+  ]
+ },
+ "lms": {
+  "k": "Web",
+  "ic": "🎓",
+  "d": "Learning management system for managing courses, students and content."
+ }
+}

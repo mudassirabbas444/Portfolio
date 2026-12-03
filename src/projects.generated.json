@@ -1,0 +1,611 @@
+[
+  {
+    "id": "ai-business-os",
+    "name": "AI Business OS",
+    "description": "This is a new [React Native](https://reactnative.dev) project, bootstrapped using [@react-native-community/cli](https://github.com/react-native-community/cli).",
+    "languages": [
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "Python"
+    ],
+    "tech": [
+      "React Native"
+    ],
+    "topics": [],
+    "pushedAt": "2026-12-02T21:26:24Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "AI-Business-OS",
+        "private": true,
+        "url": null
+      }
+    ],
+    "private": true
+  },
+  {
+    "id": "vendai-pos",
+    "name": "VendAI POS",
+    "description": "",
+    "languages": [
+      "TypeScript",
+      "PLpgSQL",
+      "JavaScript",
+      "CSS"
+    ],
+    "tech": [
+      "TypeScript"
+    ],
+    "topics": [],
+    "pushedAt": "2026-11-29T14:37:47Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "VendAI-POS",
+        "private": true,
+        "url": null
+      }
+    ],
+    "private": true
+  },
+  {
+    "id": "job-agent",
+    "name": "Job Agent",
+    "description": "Multi-tenant job-application automation. For each user it discovers postings, scores fit, tailors a résumé (with a fact-check guard), renders a PDF, fills and submits the application form, and logs the result. Each user has their own isolated pipeline, started and stopped by them.",
+    "languages": [
+      "Python",
+      "TypeScript",
+      "CSS",
+      "PLpgSQL"
+    ],
+    "tech": [],
+    "topics": [],
+    "pushedAt": "2026-11-06T18:46:58Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "Job-Agent",
+        "private": true,
+        "url": null
+      }
+    ],
+    "private": true
+  },
+  {
+    "id": "tadex",
+    "name": "TadeX",
+    "description": "Monorepo for the Gold/USDT pool-based trading platform. See requirements.md and folder-structure.md for the full spec.",
+    "languages": [
+      "TypeScript",
+      "Python",
+      "PLpgSQL",
+      "JavaScript"
+    ],
+    "tech": [
+      "TypeScript",
+      "React Native"
+    ],
+    "topics": [],
+    "pushedAt": "2026-10-07T19:12:48Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "TadeX",
+        "private": true,
+        "url": null
+      }
+    ],
+    "private": true
+  },
+  {
+    "id": "earnx",
+    "name": "EarnX",
+    "description": "This is a [Next.js](https://nextjs.org) project bootstrapped with [create-next-app](https://nextjs.org/docs/app/api-reference/cli/create-next-app).",
+    "languages": [
+      "TypeScript",
+      "PLpgSQL",
+      "JavaScript",
+      "CSS"
+    ],
+    "tech": [
+      "Supabase",
+      "Next.js",
+      "React",
+      "Zustand",
+      "Tailwind CSS",
+      "TypeScript"
+    ],
+    "topics": [],
+    "pushedAt": "2026-10-05T19:15:51Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "EarnX",
+        "private": true,
+        "url": null
+      }
+    ],
+    "private": true
+  },
+  {
+    "id": "hbderp",
+    "name": "HBDERP",
+    "description": "This is a [Next.js](https://nextjs.org) project bootstrapped with [create-next-app](https://nextjs.org/docs/app/api-reference/cli/create-next-app).",
+    "languages": [
+      "TypeScript",
+      "CSS",
+      "Python",
+      "PLpgSQL"
+    ],
+    "tech": [
+      "Next.js",
+      "React",
+      "Zustand",
+      "Tailwind CSS",
+      "TypeScript"
+    ],
+    "topics": [],
+    "pushedAt": "2026-09-18T08:29:44Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "HBDERP",
+        "private": true,
+        "url": null
+      }
+    ],
+    "private": true
+  },
+  {
+    "id": "dealistan",
+    "name": "Dealistan",
+    "description": "",
+    "languages": [
+      "JavaScript",
+      "CSS",
+      "HTML"
+    ],
+    "tech": [
+      "Firebase",
+      "React",
+      "Tailwind CSS",
+      "Express",
+      "MongoDB",
+      "Socket.io"
+    ],
+    "topics": [],
+    "pushedAt": "2026-01-14T23:52:34Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Frontend",
+        "repo": "Dealistan-Frontend",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/Dealistan-Frontend"
+      },
+      {
+        "role": "Backend",
+        "repo": "Dealistan_Backend",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/Dealistan_Backend"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "ghazali_foods",
+    "name": "Ghazali Foods",
+    "description": "",
+    "languages": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "tech": [
+      "React",
+      "Tailwind CSS",
+      "Express",
+      "Firebase",
+      "MongoDB",
+      "Socket.io"
+    ],
+    "topics": [],
+    "pushedAt": "2026-01-14T23:22:42Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Frontend",
+        "repo": "Ghazali_Foods_Frontend",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/Ghazali_Foods_Frontend"
+      },
+      {
+        "role": "Backend",
+        "repo": "Ghazali_Foods_Backend",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/Ghazali_Foods_Backend"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "roi",
+    "name": "ROI",
+    "description": "",
+    "languages": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "tech": [
+      "React",
+      "Tailwind CSS",
+      "Express",
+      "Firebase",
+      "MongoDB",
+      "Socket.io"
+    ],
+    "topics": [],
+    "pushedAt": "2025-12-18T14:56:58Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Frontend",
+        "repo": "ROI_Frontend",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/ROI_Frontend"
+      },
+      {
+        "role": "Backend",
+        "repo": "ROI_Backend",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/ROI_Backend"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "debatify",
+    "name": "Debatify",
+    "description": "A comprehensive Website for a debating application built with Node.js, Express, and MongoDB. This provides authentication, debate management, argument submission, voting, and AI-powered argument generation.",
+    "languages": [
+      "JavaScript"
+    ],
+    "tech": [
+      "Express",
+      "MongoDB"
+    ],
+    "topics": [],
+    "pushedAt": "2025-07-21T11:03:18Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "Debatify",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/Debatify"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "chat-app",
+    "name": "Chat App",
+    "description": "A modern real-time chat application built with React Native, Express.js, and Firebase.",
+    "languages": [
+      "JavaScript"
+    ],
+    "tech": [
+      "Express",
+      "Firebase",
+      "Expo",
+      "TypeScript",
+      "React Native"
+    ],
+    "topics": [],
+    "pushedAt": "2025-07-19T21:43:31Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "Chat-App",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/Chat-App"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "freelancehive",
+    "name": "FreelanceHive",
+    "description": "FreelanceHive is a comprehensive full-stack platform connecting buyers and sellers of freelance services. It supports gig creation, order processing, payments, user authentication, real-time chat and meetings, AI-powered tools, analytics, and buyer requests. The platform is composed of a React web frontend, a React Nat",
+    "languages": [
+      "JavaScript",
+      "Jupyter Notebook",
+      "CSS",
+      "HTML"
+    ],
+    "tech": [
+      "Express",
+      "MongoDB",
+      "Socket.io",
+      "Stripe",
+      "Expo",
+      "React",
+      "React Native"
+    ],
+    "topics": [],
+    "pushedAt": "2025-07-19T21:27:25Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "FreelanceHive",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/FreelanceHive"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "event-booking-api",
+    "name": "Event Booking API",
+    "description": "A RESTful API for managing events, user authentication, RSVPs, and admin controls, built with Node.js, Express, and Firebase Firestore.",
+    "languages": [
+      "JavaScript"
+    ],
+    "tech": [
+      "Express",
+      "Firebase"
+    ],
+    "topics": [],
+    "pushedAt": "2025-07-19T21:04:04Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Backend",
+        "repo": "Event-Booking-API",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/Event-Booking-API"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "salemart",
+    "name": "SaleMart",
+    "description": "A modern, full-featured e-commerce mobile application built with React Native, Expo, and Firebase. This app provides a complete shopping experience with user authentication, product browsing, wishlist management, and order tracking.",
+    "languages": [
+      "JavaScript"
+    ],
+    "tech": [
+      "Expo",
+      "Firebase",
+      "React",
+      "React Native"
+    ],
+    "topics": [],
+    "pushedAt": "2025-07-19T20:56:46Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "SaleMart",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/SaleMart"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "job-board-api",
+    "name": "Job Board API",
+    "description": "A comprehensive job board API built with Node.js, Express, MongoDB, GraphQL, JWT authentication, and WebSocket for real-time updates.",
+    "languages": [
+      "JavaScript"
+    ],
+    "tech": [
+      "Express",
+      "GraphQL",
+      "MongoDB",
+      "Socket.io"
+    ],
+    "topics": [],
+    "pushedAt": "2025-07-19T20:52:09Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Backend",
+        "repo": "Job-Board-API",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/Job-Board-API"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "airlinereservationsystem",
+    "name": "AirlineReservationSystem",
+    "description": "This project is an Airline Reservation System built using Java Swing for the user interface and MySQL for the database backend. It is designed to manage airline operations such as flight scheduling, ticket booking, user management, and reporting.",
+    "languages": [
+      "Java"
+    ],
+    "tech": [],
+    "topics": [],
+    "pushedAt": "2025-07-03T07:43:35Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "AirlineReservationSystem",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/AirlineReservationSystem"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "videomate",
+    "name": "VideoMate",
+    "description": "A full-stack video sharing platform built with React (frontend) and Node.js/Express (backend). Users can upload, view, and manage videos, as well as interact with other users.",
+    "languages": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "tech": [
+      "React",
+      "Express",
+      "MongoDB"
+    ],
+    "topics": [],
+    "pushedAt": "2025-07-03T07:34:46Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "VideoMate",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/VideoMate"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "hostel-project",
+    "name": "Hostel Project",
+    "description": "",
+    "languages": [
+      "PHP",
+      "Hack",
+      "CSS"
+    ],
+    "tech": [],
+    "topics": [],
+    "pushedAt": "2025-07-02T07:10:12Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "Hostel-Project",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/Hostel-Project"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "hostel-database",
+    "name": "Hostel Database",
+    "description": "",
+    "languages": [
+      "Java"
+    ],
+    "tech": [],
+    "topics": [],
+    "pushedAt": "2025-06-30T02:58:41Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "Hostel-Database",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/Hostel-Database"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "store-management-system",
+    "name": "Store Management System",
+    "description": "",
+    "languages": [
+      "Java",
+      "CSS"
+    ],
+    "tech": [],
+    "topics": [],
+    "pushedAt": "2025-06-30T02:55:47Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "Store-Management-System",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/Store-Management-System"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "ecommerce-website",
+    "name": "Ecommerce Website",
+    "description": "This is the dynamic e-commerce website where customer can visit page, search products, register, add to cart, purchase products with Stripe payment system and it also have admin panel where admin can add, delete, update -- post, site &amp; user. Also we provide repairing service where user can check their offers based ",
+    "languages": [
+      "PHP",
+      "CSS",
+      "JavaScript",
+      "Hack"
+    ],
+    "tech": [],
+    "topics": [],
+    "pushedAt": "2025-06-30T02:44:00Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "Ecommerce-Website",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/Ecommerce-Website"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "android-food-app-",
+    "name": "Android Food App",
+    "description": "",
+    "languages": [
+      "Java"
+    ],
+    "tech": [],
+    "topics": [],
+    "pushedAt": "2025-06-30T02:40:02Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "Android-Food-App-",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/Android-Food-App-"
+      }
+    ],
+    "private": false
+  },
+  {
+    "id": "lms",
+    "name": "LMS",
+    "description": "",
+    "languages": [],
+    "tech": [],
+    "topics": [],
+    "pushedAt": "2025-06-29T20:39:48Z",
+    "stars": 0,
+    "parts": [
+      {
+        "role": "Repo",
+        "repo": "LMS",
+        "private": false,
+        "url": "https://github.com/mudassirabbas444/LMS"
+      }
+    ],
+    "private": false
+  }
+]
