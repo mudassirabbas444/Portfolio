@@ -1,16 +1,75 @@
-# React + Vite
+# Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal developer portfolio website for Mudassir Abbas, a full-stack, React Native and AI engineer, built with React and Vite.
 
-Currently, two official plugins are available:
+Live demo: https://mudassir-abbas-portfolio.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Overview
 
-## React Compiler
+A single-page portfolio that presents skills, selected projects, work experience and contact details. Project cards combine a hand-curated list with data pulled from the owner's GitHub account by a sync script, grouping frontend and backend repositories into one project and showing private repositories without source links.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the Oxlint configuration
+- Single-page layout with Home, Skills, Projects, Experience and Contact sections and scroll-aware navigation.
+- Typed headline effect, animated counters and scroll-reveal animations (custom hooks in `src/hooks.js`).
+- Projects section with category filters and tiered ordering (flagship products first, then newest push).
+- GitHub sync script (`npm run sync`) that reads repositories through the GitHub CLI, detects languages and technologies, and writes `src/projects.generated.json`.
+- Per-project overrides in `src/overrides.json` for descriptions, category, icon and technology tags.
+- Mailto and GitHub contact links.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tech stack
+
+- React 18
+- Vite 5 with `@vitejs/plugin-react`
+- Plain CSS (`src/styles.css`, `src/index.css`, `src/App.css`)
+- Oxlint configuration (`.oxlintrc.json`)
+- GitHub CLI (`gh`) for the sync script
+
+## Project structure
+
+```
+index.html                    Vite entry HTML and page metadata
+vite.config.js                Vite configuration
+public/                       Static assets (favicon, icon sprite)
+scripts/sync-github.mjs       Generates project data from GitHub repositories
+src/
+  main.jsx                    React entry point
+  App.jsx                     Page sections and components
+  data.js                     Curated projects, skills, experience, tiers
+  hooks.js                    Reveal, typed text and counter hooks
+  overrides.json              Manual overrides for synced projects
+  projects.generated.json     Output of the sync script
+  *.css                       Styles
+```
+
+## Prerequisites
+
+- Node.js 18 or later and npm
+- For `npm run sync` only: GitHub CLI authenticated with `gh auth login`
+
+## Setup & installation
+
+```bash
+git clone https://github.com/mudassirabbas444/Portfolio.git
+cd Portfolio
+npm install
+```
+
+Environment variables: none are read by the code. The sync script uses your local `gh` authentication and does not bundle any token.
+
+## Running locally
+
+```bash
+npm run dev       # start the Vite dev server
+npm run sync      # refresh src/projects.generated.json from GitHub
+npm run build     # production build into dist/
+npm run preview   # serve the production build locally
+```
+
+## Build and deploy
+
+`npm run build` outputs a static site to `dist/`, which can be hosted on any static host. The live site is hosted on Vercel.
+
+## License
+
+No license file is included in this repository.
